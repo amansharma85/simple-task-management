@@ -78,5 +78,7 @@ The functionalities of the application include:
        - npm install axios
   - React Router Dom
        - npm install react-router-dom
+# Deploy
 
+-https://amansharma85.github.io/simple-task-management/
   
